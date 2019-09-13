@@ -1,5 +1,3 @@
-# Amazing CSS Posts
-
 List of all posts in [amazingcss.com](http://amazingcss.com):
 
 * [Simple pure CSS dropdown menu by Phil Hoyt](http://amazingcss.com/simple-pure-css-dropdown-menu-by-phil-hoyt)
